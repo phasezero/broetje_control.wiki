@@ -1,0 +1,4 @@
+The LPB Datastream is partly reverse engeneered. A good page to start is [Steini's homepage](http://steini.net/wp/?p=139).
+##What else did I found out
+Because of the given introduction into the protocol I was able to recognize that there is a timeout of about 0.05s in between 2 directly sent messages. so I decided to divide da datastream into parts if there is ga gab of more than 0.01s. between two sent bytes.
+I had to implement my own method for this because the timeout setting in PySerial didn't work for me... or I was just to dumb to use it correctly. No matter what after testing a littzle bit  it seems to work right now so it's time to create the Class LPBMessage for one message and store them into the database for further development.
