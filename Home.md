@@ -8,6 +8,7 @@ Reqired Packages are:
 - serial, for serial connection to Serial USB interface of my eBus coupler
 
 To install them:
+
     sudo apt-get install python3 python3-pip
     sudo pip3 install setuptools
     sudo pip3 install PyCRC
